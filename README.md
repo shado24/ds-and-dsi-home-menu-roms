@@ -5,3 +5,7 @@ sadly, i could not get the nds one but there is the firmware.bin file from my ds
 there are the arm7 and arm9 bios of the nds and the dsi, there is also all the main dsi apps
 # how to run
 just open the rom with a ds emu(the dsi menu rom cannot be ran by any emu for some reasons)
+
+# Edit
+
+This repo will also be migrated to google drive in the folder called "dumps"
