@@ -8,4 +8,4 @@ just open the rom with a ds emu(the dsi menu rom cannot be ran by any emu for so
 
 # Edit
 
-This repo will also be migrated to google drive in the folder called "dumps"
+This repo will also be migrated to google drive in the folder called "dumps" on new years day
